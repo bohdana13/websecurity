@@ -1,15 +1,3 @@
-### GET HELLO USER
-GET http://localhost:8080/api/v1/books/hello/user
-###
-
-### GET HELLO ADMIN
-GET http://localhost:8080/api/v1/books/hello/admin
-###
-
-### GET HELLO UNKNOWN
-GET http://localhost:8080/api/v1/books/hello/unknown
-###
-
 ### GET ALL ITEMS
 GET http://localhost:8080/api/v1/books
 ###
@@ -45,3 +33,14 @@ Content-Type: application/json
 
 ###
 
+### GET HELLO USER
+GET http://localhost:8080/api/v1/books/hello/user
+###
+
+### GET HELLO ADMIN
+GET http://localhost:8080/api/v1/books/hello/admin
+###
+
+### GET HELLO UNKNOWN
+GET http://localhost:8080/api/v1/books/hello/unknown
+###
