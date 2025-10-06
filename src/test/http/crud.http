@@ -1,0 +1,47 @@
+### GET HELLO USER
+GET http://localhost:8080/api/v1/books/hello/user
+###
+
+### GET HELLO ADMIN
+GET http://localhost:8080/api/v1/books/hello/admin
+###
+
+### GET HELLO UNKNOWN
+GET http://localhost:8080/api/v1/books/hello/unknown
+###
+
+### GET ALL ITEMS
+GET http://localhost:8080/api/v1/books
+###
+
+### GET ONE ITEM
+GET http://localhost:8080/api/v1/books/2
+
+###
+
+### DELETE ONE ITEM
+DELETE http://localhost:8080/api/v1/books/3
+
+###
+
+### CREATE ONE ITEM
+POST http://localhost:8080/api/v1/books
+Content-Type: application/json
+
+{
+  "name": "name4",
+  "description": "d4"
+}
+### UPDATE ONE ITEM
+PUT http://localhost:8080/api/v1/books
+Content-Type: application/json
+
+{
+  "id": "2",
+  "name": "The Little Prince",
+  "description": "'The Little Prince' is a poignant tale about a young prince from a distant asteroid who explores various planets, learning valuable lessons about love, responsibility, and the absurdities of adulthood."
+}
+
+
+###
+
