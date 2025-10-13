@@ -62,4 +62,14 @@ public class BookRestController {
         return "Hello Unknown!";
     }
 
+    @GetMapping("hello/superadmin")
+    public String helloSuperadmin() {
+        return "Hello superadmin!";
+    }
+
+    @GetMapping("hello/shared")
+    public String helloshared() {
+        return "Hello Admin or User!";
+    }
+
 }

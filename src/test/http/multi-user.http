@@ -1,0 +1,94 @@
+### 1. ADMIN role accesses ADMIN endpoint (Success)
+GET http://localhost:8080/api/v1/books/hello/admin
+Authorization: Basic admin admin
+Accept: application/json
+###
+
+### 2. USER role attempts to access ADMIN endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/admin
+Authorization: Basic user user
+Accept: application/json
+###
+
+### 3. SUPERADMIN role attempts to access ADMIN endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/admin
+Authorization: Basic superadmin superadmin
+Accept: application/json
+###
+
+### 4. Attempt to access ADMIN endpoint with bad credentials (Unauthorized)
+GET http://localhost:8080/api/v1/books/hello/admin
+Authorization: Basic admin wrongpassword
+Accept: application/json
+###
+
+### 5. Attempt to access ADMIN endpoint with no credentials (Unauthorized)
+GET http://localhost:8080/api/v1/books/hello/admin
+Accept: application/json
+###
+
+### 6. USER role accesses USER endpoint (Success)
+GET http://localhost:8080/api/v1/books/hello/user
+Authorization: Basic user user
+Accept: application/json
+###
+
+### 7. ADMIN role attempts to access USER endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/user
+Authorization: Basic admin admin
+Accept: application/json
+###
+
+### 8. SUPERADMIN role accesses SUPERADMIN endpoint (Success)
+GET http://localhost:8080/api/v1/books/hello/superadmin
+Authorization: Basic superadmin superadmin
+Accept: application/json
+###
+
+### 9. USER role attempts to access SUPERADMIN endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/superadmin
+Authorization: Basic user user
+Accept: application/json
+###
+
+### 10. ADMIN role attempts to access SUPERADMIN endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/superadmin
+Authorization: Basic admin admin
+Accept: application/json
+###
+
+### 11. Attempt to access SUPERADMIN endpoint with bad credentials (Unauthorized)
+GET http://localhost:8080/api/v1/books/hello/superadmin
+Authorization: Basic superadmin wrongpassword
+Accept: application/json
+###
+
+### 12. Accessing public endpoint with NO credentials (Success)
+GET http://localhost:8080/api/v1/books/hello/unknown
+Accept: application/json
+###
+
+### 13. ADMIN role accesses shared endpoint (Success)
+GET http://localhost:8080/api/v1/books/hello/shared
+Authorization: Basic admin admin
+Accept: application/json
+###
+
+### 14. USER role accesses shared endpoint (Success)
+GET http://localhost:8080/api/v1/books/hello/shared
+Authorization: Basic user user
+Accept: application/json
+###
+
+### 15. SUPERADMIN role attempts to access shared endpoint (Forbidden)
+GET http://localhost:8080/api/v1/books/hello/shared
+Authorization: Basic superadmin superadmin
+Accept: application/json
+###
+
+### 16. Anonymous user attempts to access shared endpoint (Unauthorized)
+GET http://localhost:8080/api/v1/books/hello/shared
+Accept: application/json
+###
+
+
