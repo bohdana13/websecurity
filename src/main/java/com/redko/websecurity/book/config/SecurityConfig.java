@@ -41,7 +41,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/v1/books/hello/user").hasRole("USER")
                         .requestMatchers("/api/v1/books/hello/superadmin").hasRole("SUPERADMIN")
                         .requestMatchers("/api/v1/books/hello/shared").hasAnyRole("ADMIN", "USER")
-                        .anyRequest().permitAll()
+                        .anyRequest().authenticated()
                 )
                 .httpBasic(Customizer.withDefaults());
 
